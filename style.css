@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #000;
+  list-style: none;
+  text-decoration: none;
+  text-transform: none;
+}
+
+html,
+body {
+  width: 100vw;
+  height: 100vh;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 2rem;
+
+  position: relative;
+}
+
+header,
+main,
+footer {
+  border: none;
+  border-radius: 8px;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.9);
+}
+
+header {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: auto;
+  margin-top: 8px;
+
+  height: 4.2rem;
+
+  width: 90%;
+  background-color: ;
+
+  & .ulHeader {
+    width: 100%;
+    height: 100%;
+    margin: auto;
+    padding: 0.5rem;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    & li {
+      box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+      border-radius: 5px;
+      padding: 0.3rem;
+    }
+  }
+}
+
+main {
+  position: relative;
+  width: 85%;
+  margin: 7rem 0;
+  height: 98%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  & .sctHiden {
+    display: none;
+  }
+
+  & .sctMestre {
+    position: relative;
+    margin: auto;
+    border: 1px solid black;
+    width: 90%;
+    height: 97%;
+
+    & h1 {
+      position: absolute;
+      top: 0;
+      right: 0;
+    }
+    & button {
+      position: absolute;
+      padding: 1rem;
+      font-size: 24pt;
+      font-weight: 900;
+      border-radius: 5px;
+      border: none;
+      box-shadow: 3px 2px 10px rgba(0, 0, 0, 0.5);
+    }
+    & .btnTop {
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      transform: rotate(270deg);
+    }
+    & .btnRight {
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    & .btnBottom {
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      transform: rotate(90deg);
+    }
+    & .btnLeft {
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+  }
+}
+
+footer {
+  position: absolute;
+  bottom: 0;
+  margin-bottom: 5px;
+  height: 6rem;
+  width: 90%;
+}
